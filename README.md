@@ -52,10 +52,10 @@ Esto significa que no se requiere inversión extra y que el flujo puede sostener
 
 ## ⚙️ Herramientas y Tecnologías
 
-- **Lenguaje:** Python 3.11 + Visual Studio Code.  
+- **Lenguaje:** Python + Visual Studio Code.  
 - **Modelos:**  
   - GPT-4o-mini (texto).  
-  - NightCafe o DALL·E (imagen).  
+  - DALL·E (imagen).  
 - **Técnicas de Fast Prompting:**  
   - Few-shot prompting (ejemplos mínimos).  
   - Compresión y reescritura de instrucciones para optimizar tokens.  
@@ -77,7 +77,7 @@ La POC en Python incluirá:
 
 ### Casos de prueba
 1. **Generación de copys publicitarios (T→T):**  
-   - Input: barrio=Alta Córdoba, clima=lluvia, horario=noche, canal=IG, descuento=20%.  
+   - Input: clima=lluvia, horario=noche, canal=IG, descuento=20%.  
    - Output: JSON con 3 copys.  
 
 2. **Generación de banners (T→I):**  
